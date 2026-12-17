@@ -1,0 +1,21 @@
+# CIFAR-10 dataset (downloaded by torchvision into ./data)
+data/
+cifar-10-python.tar.gz
+cifar-10-batches-py/
+
+# Starter download
+*.zip
+__MACOSX/
+
+# Model checkpoints / saved weights
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
