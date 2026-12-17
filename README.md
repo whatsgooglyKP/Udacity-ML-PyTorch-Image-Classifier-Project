@@ -6,7 +6,8 @@ Build a PyTorch image classifier on **CIFAR-10** in the starter notebook, compar
 There are **no** train.py / predict.py command-line scripts for this project.
 
 ## Contents
-- `CIFAR-10_Image_Classifier-STARTER.ipynb` — official starter notebook (from the classroom's starter zip), unmodified, not yet solved.
+- `CIFAR-10_Image_Classifier-STARTER.ipynb` — completed, executed PyTorch CIFAR-10 image classifier notebook (88.98% validation / 88.40% test accuracy).
+- `CIFAR-10_Image_Classifier-STARTER.html` — static HTML export of the executed notebook.
 - `docs/` — classroom rubric, overview, and working-locally pages, plus `RUBRIC_AND_CHECKLIST.md`.
 - `data/` — CIFAR-10 download location (git-ignored).
 
@@ -46,3 +47,6 @@ jupyter lab CIFAR-10_Image_Classifier-STARTER.ipynb
 ## Submit
 Per the classroom page: zip the completed notebook and submit it on the submission page at the end of the lesson.
 See `docs/RUBRIC_AND_CHECKLIST.md` for the rubric and checklist.
+
+## Acknowledgments
+AI-assisted with Grok Bot by xAI (12/16/2026–12/17/2026) — debugging, code review, and rubric check.
