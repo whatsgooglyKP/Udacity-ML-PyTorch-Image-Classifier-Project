@@ -21,14 +21,10 @@ There are **no** `train.py` / `predict.py` command-line scripts for this project
 Requirements: Python 3.6+, PyTorch 1.4+, torchvision 0.8+, NumPy 1.16+, Matplotlib 3.0+.
 
 ```bash
-cd /workspace/udacity/image-classifier
-python3 -m venv .venv            # or: uv venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-pip install torch torchvision numpy matplotlib jupyterlab
+pip install -r requirements.txt
 ```
-
-On this box a `.venv` already exists with CPU builds: `torch 2.16.0+cpu`, `torchvision 0.29.2+cpu`,
-`numpy`, `matplotlib`, and `jupyterlab` (Python 3.13). Training runs on CPU.
 
 ## Dataset
 CIFAR-10 is bundled with `torchvision` and downloads automatically when the notebook creates the
